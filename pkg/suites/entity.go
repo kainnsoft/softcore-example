@@ -1,0 +1,3 @@
+package suites
+
+const testContainerImagePrefix = ""

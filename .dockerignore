@@ -1,0 +1,16 @@
+.git/
+.env*
+.idea/
+.vscode
+docker-compose.*
+report-*
+.gitlab/
+/kontemplatepy*
+/render*
+/cicd
+/cicd*
+/Dockerfile*
+.dockerignore
+.gitignore
+.gitlab-ci.yml.bak
+.gitmodules

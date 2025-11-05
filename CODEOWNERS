@@ -1,0 +1,17 @@
+[CICD] @team-cicd
+/cicd/docker-swarm/
+/cicd/k8s/
+/cicd/schema-deploy.yaml
+/cicd/vars/common.yaml
+Dockerfile 
+Dockerfile.base
+CODEOWNERS
+[Developers] ******* @a.kabanov_auto.ru
+!/cicd/docker-swarm/
+!/cicd/k8s/
+!/cicd/schema-deploy.yaml
+!/cicd/vars/common.yaml
+!Dockerfile 
+!Dockerfile.base
+!CODEOWNERS
+*
